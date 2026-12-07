@@ -1,0 +1,10 @@
+D:\Visual studio\bonusDecorator\bonusDecorator\bin\Debug\bonusDecorator.exe.config
+D:\Visual studio\bonusDecorator\bonusDecorator\bin\Debug\bonusDecorator.exe
+D:\Visual studio\bonusDecorator\bonusDecorator\bin\Debug\bonusDecorator.pdb
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.csproj.AssemblyReference.cache
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.Form1.resources
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.Properties.Resources.resources
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.csproj.GenerateResource.cache
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.csproj.CoreCompileInputs.cache
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.exe
+D:\Visual studio\bonusDecorator\bonusDecorator\obj\Debug\bonusDecorator.pdb
